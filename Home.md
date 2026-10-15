@@ -12,82 +12,16 @@ Tampilkan bagian-bagian berikut di halaman utama:
 
  tambahkan gambar di sebelah kanan : https://github.com/virtueterna28/kopastra/blob/main/mentahan%20foto/IMG-20250830-WA0047-scaled.jpeg?raw=true
 
-2. Struktur Keanggotaan Team Artistik 
+2. kumpulan prestasi yang diraih
 
-Ketua angkatan:  Muhammad Dzaky Ammar
-Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9191.jpg?raw=true
-Nama Instagram : @dzakmarr
-Link Instagram : https://www.instagram.com/dzakmarr/
-
-Wakil ketua angkatan : M. Dhaif Kusyu Nur H. 
-Foto : https://github.com/virtueterna28/kopastra/blob/main/mentahan%20foto/DSC05199.jpg?raw=true 
-Nama Instagram : @dhaiif._ 
-Link Instagram : https://www.instagram.com/dhaiif._/
-
-Sekretaris : Muhandis Alfathihatul Quds 
-Foto : https://github.com/virtueterna28/GPH/blob/main/foto/DSC04197.jpg?raw=true 
-Nama Instagram : @howndiz 
-Link Instagram : https://www.instagram.com/howndiz/
-
-bendahara: Omar Maqil Ghaisani
-Foto :  
-Nama Instagram : @omarmqil
-Link Instagram : https://www.instagram.com/omarmqil?stkn=MTFnNjJ0dWt6OHY4aQ==
-
-Anggota : darwin
-Foto :  
+nama:  
+Foto : 
+nama prestasi : 
+nama prestasi : 
 Nama Instagram : 
-Link Instagram :
+Link Instagram : 
 
- Anggota : Muhammad Dzaki Nafil
-Foto : https://github.com/virtueterna28/GPH/blob/main/foto/DSC04256.jpg?raw=true
-Nama Instagram : @zacknaf_
-Link Instagram : https://www.instagram.com/zacknaf_/
-
-Anggota : gagah
-Foto :  
-Nama Instagram : 
-Link Instagram :
-
-Anggota : said Khotob
-Foto :  
-Nama Instagram : 
-Link Instagram :
-
-Anggota : lala
-Foto :  
-Nama Instagram : 
-Link Instagram :
-
-Anggota: gaga
-Foto :  
-Nama Instagram : 
-Link Instagram :
-
-Anggota : kalo
-Foto :  
-Nama Instagram : 
-Link Instagram :
-
-Anggota : ucu
-Foto :  
-Nama Instagram : 
-Link Instagram :
-
-Anggota : budi
-Foto :  
-Nama Instagram : 
-Link Instagram :
-
-Anggota : kala
-Foto :  
-Nama Instagram : 
-Link Instagram :
-
-Anggota : jja
-Foto :  
-Nama Instagram : 
-Link Instagram :
+buatkan format
 
 3. Tambahkan media sosial seperti 
  Instagram
