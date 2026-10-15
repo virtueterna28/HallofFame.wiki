@@ -1,4 +1,4 @@
-Butatkan sebuah website Hall of Fame yang modern, elegan, dan informatif untuk " kumpulan prestasi anggota Veterna ", sebuah himpunan siswa Veterna yang telah berprestasi  di lingkungan pondok pesantren Ar-rohmah putra.Halaman utama harus memiliki tampilan pembuka (hero section) dengan gambar berkualitas tinggi, logo Veterna, buat image slider di bagian home page bagian header dengan image berikut :
+website Hall of Fame yang modern, elegan, dan informatif untuk " kumpulan prestasi anggota Veterna ", sebuah himpunan siswa Veterna yang telah berprestasi  di lingkungan pondok pesantren Ar-rohmah putra.Halaman utama harus memiliki tampilan pembuka (hero section) dengan gambar berkualitas tinggi, logo Veterna, buat image slider di bagian home page bagian header dengan image berikut :
 
 https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Beranda/coban%20talun%20veterna.png?raw=true
 https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg 
@@ -7,9 +7,8 @@ logo Veterna : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20
 
 Tampilkan bagian-bagian berikut di halaman utama:
 
-1. Tentang BTS Dan Team Artistik
- Team Penggerak Angkatan Veteran adalah jantung pergerakan, poros kepemimpinan, dan motor utama dalam merawat serta menguatkan solidaritas seluruh santri Angkatan Veteran. Dibentuk atas dasar kesadaran akan pentingnya persatuan (ukhuwah), tim ini berperan sebagai jembatan sinergi yang menggerakkan setiap ide, potensi, dan semangat anggota angkatan menuju visi bersama.
-
+1. Tentang prestasi veterna
+ Anggota Veterna memiliki banyak prestasi mulai dari segi akademik maupun non akademik sehingga menjadikan santri Veterna Memiliki potensi pada bidang yang ia tekuni.
  tambahkan gambar di sebelah kanan : https://github.com/virtueterna28/kopastra/blob/main/mentahan%20foto/IMG-20250830-WA0047-scaled.jpeg?raw=true
 
 2. kumpulan prestasi yang diraih
@@ -18,10 +17,11 @@ nama:
 Foto : 
 nama prestasi : 
 nama prestasi : 
+nama prestasi : 
 Nama Instagram : 
 Link Instagram : 
 
-buatkan format
+ format tersebut sebanyak 75 yang dapat di isi oleh programer
 
 3. Tambahkan media sosial seperti 
  Instagram
